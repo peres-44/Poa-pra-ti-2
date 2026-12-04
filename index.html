@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POA PRA TI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topo">
+    <a href="#inicio" class="logo">POA <span>PRA TI</span></a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="inicio" id="inicio">
+      <div>
+        <p class="subtitulo">PORTO ALEGRE • 2026</p>
+        <h1>Descubra o que<br>rola em <span>POA.</span></h1>
+        <p class="texto-inicio">Shows, festivais e programas para aproveitar a cidade. Encontre teu próximo rolê por aqui.</p>
+        <a href="#eventos" class="botao">Ver eventos</a>
+      </div>
+
+      <div class="destaque">
+        <p>POA PRA TI</p>
+        <strong>VIVA A<br>CIDADE.</strong>
+        <span>EVENTOS • MÚSICA • CULTURA</span>
+      </div>
+    </section>
+
+    <section class="eventos" id="eventos">
+      <p class="subtitulo">ESCOLHE TEU PRÓXIMO PROGRAMA</p>
+      <h2>Eventos em destaque</h2>
+      <p class="descricao">Confira algumas opções em Porto Alegre.</p>
+
+      <div class="filtros">
+        <button class="filtro ativo" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="musica">Música</button>
+        <button class="filtro" data-filtro="cultura">Cultura</button>
+      </div>
+
+      <div class="lista-eventos">
+        <article class="card-evento" data-categoria="musica">
+          <div class="capa rap">
+            <span>FESTIVAL • 2026</span>
+            <strong>RAP<br>IN CENA</strong>
+          </div>
+
+          <div class="conteudo-card">
+            <p class="categoria">MÚSICA</p>
+            <h3>Rap In Cena 2026</h3>
+            <p>Festival de hip-hop que reúne música e cultura urbana em dois dias de programação.</p>
+            <p class="informacao">12 e 13 de dezembro • Parque Harmonia</p>
+            <a href="#rap" class="link">Ver detalhes →</a>
+          </div>
+        </article>
+
+        <article class="card-evento" data-categoria="cultura">
+          <div class="capa natal">
+            <span>NATAL • 2026</span>
+            <strong>PORTO ALEGRE<br>ENCANTADA</strong>
+          </div>
+
+          <div class="conteudo-card">
+            <p class="categoria">CULTURA</p>
+            <h3>Porto Alegre Encantada</h3>
+            <p>Programação de Natal com luzes, corais, feira e atrações no Parque Harmonia.</p>
+            <p class="informacao">3 a 23 de dezembro • Parque Harmonia</p>
+            <a href="#encantada" class="link">Ver detalhes →</a>
+          </div>
+        </article>
+      </div>
+
+      <section class="detalhes" id="rap">
+        <p class="categoria">MÚSICA • FESTIVAL</p>
+        <h2>Rap In Cena 2026</h2>
+        <p>O Rap In Cena é um festival dedicado ao hip-hop e à cultura urbana. A edição de 2026 marca 12 anos do evento.</p>
+
+        <div class="dados">
+          <div><span>DATA</span><strong>12 e 13 de dezembro de 2026</strong></div>
+          <div><span>HORÁRIO</span><strong>A partir das 13h. Confira a programação oficial.</strong></div>
+          <div><span>LOCAL</span><strong>Parque Harmonia, Porto Alegre</strong></div>
+          <div><span>ENDEREÇO</span><strong>Av. José Loureiro da Silva, 255 — Praia de Belas</strong></div>
+          <div><span>INGRESSOS</span><strong>Valores variam conforme o lote.</strong></div>
+          <div><span>CLASSIFICAÇÃO</span><strong>16 anos. Consulte as regras para menores.</strong></div>
+        </div>
+
+        <a class="botao" href="https://rapincena.com.br/" target="_blank" rel="noopener noreferrer">Site oficial</a>
+        <a class="botao secundario" href="https://www.bilheteriadigital.com/rap-in-cena-festival" target="_blank" rel="noopener noreferrer">Ingressos</a>
+        <p class="fonte">Confira horários, valores e regras nos canais oficiais antes do evento.</p>
+      </section>
+
+      <section class="detalhes" id="encantada">
+        <p class="categoria">CULTURA • NATAL</p>
+        <h2>Porto Alegre Encantada</h2>
+        <p>Uma programação especial de Natal no Parque Harmonia, com iluminação, corais, feira e atrações para moradores e visitantes.</p>
+
+        <div class="dados">
+          <div><span>DATA</span><strong>3 a 23 de dezembro de 2026</strong></div>
+          <div><span>HORÁRIO</span><strong>Terça a domingo, das 17h às 23h</strong></div>
+          <div><span>LOCAL</span><strong>Parque Harmonia, Porto Alegre</strong></div>
+          <div><span>ENDEREÇO</span><strong>Av. José Loureiro da Silva, 255 — Praia de Belas</strong></div>
+          <div><span>ENTRADA</span><strong>Área Encantos de Natal gratuita. Vila da Harmonia com atrações pagas.</strong></div>
+          <div><span>VALORES</span><strong>R$ 20 por pessoa em dias de semana; passe família de R$ 200 para até 4 pessoas nos fins de semana.</strong></div>
+        </div>
+
+        <a class="botao" href="https://prefeitura.poa.br/gp/noticias/porto-alegre-encantada-tera-atracoes-ineditas-de-natal-e-festa-de-reveillon-no-harmonia" target="_blank" rel="noopener noreferrer">Ver informações</a>
+        <p class="fonte">Valores e programação podem mudar. Consulte a Prefeitura antes da visita.</p>
+      </section>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <p class="subtitulo">SOBRE O PROJETO</p>
+      <h2>POA PRA TI</h2>
+      <p>O site foi criado para facilitar a busca por eventos e atividades em Porto Alegre. A ideia é reunir opções em um só lugar e ajudar a descobrir novos programas pela cidade.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#inicio" class="logo">POA <span>PRA TI</span></a>
+    <p>POA PRA TI • 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
